@@ -1,0 +1,104 @@
+/* Modal.module.css */
+.modalContainer_Modal {
+  display: none;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000000b0;
+  z-index: 5;
+  background-size: 400% 400%;
+  animation: gradientAnimation_Modal 5s ease infinite;
+}
+
+.modalShow_Modal {
+  display: flex;
+}
+
+@keyframes gradientAnimation_Modal {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.modalContent_Modal {
+  z-index: 1;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 10px;
+  width: 300px;
+  max-width: 90%;
+  animation: fadeIn_Modal 0.5s;
+}
+
+.closeButton_Modal {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.circle_Modal {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: rgb(15, 0, 153);
+  animation: floatAnimation_Modal 6s infinite alternate;
+  z-index: -2;
+}
+
+.circle_Modal::before,
+.circle_Modal::after {
+  content: '';
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background-color: rgba(11, 0, 105, 0.3);
+  animation: floatAnimation_Modal 5s infinite alternate;
+  z-index: -2;
+}
+
+.circle_Modal::before {
+  top: -80px;
+  left: 0;
+}
+
+.circle_Modal::after {
+  bottom: -80px;
+  right: 0;
+}
+
+@keyframes floatAnimation_Modal {
+  0% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(-20px) translateX(20px);
+  }
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+}
+
+@keyframes fadeIn_Modal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

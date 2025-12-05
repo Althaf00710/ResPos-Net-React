@@ -1,0 +1,21 @@
+.arrowBtn {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 1em;
+  padding: 0;
+}
+
+.arrowBtn:hover {
+  background-color: rgb(203, 238, 255);
+}
+
+.arrowIcon {
+  transition: transform 0.3s ease;
+  display: inline-block;
+  color: rgb(41, 41, 41);
+}
+
+.rotate {
+  transform: rotate(180deg);
+}

@@ -1,0 +1,17 @@
+.editBtn {
+    background-color: #3d00bb;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    margin-right: 5px;
+}
+
+.editBtn:hover {
+    background-color: #4a00dd;
+}
+
+.editBtn img {
+    width: 16px;
+    height: auto;
+}

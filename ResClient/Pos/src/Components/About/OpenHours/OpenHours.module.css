@@ -1,0 +1,143 @@
+/* OpenHours.module.css */
+.openHours {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', -apple-system;
+}
+
+.openHours h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.openHoursTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+.openHoursTable th,
+.openHoursTable td {
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.openHoursTable th {
+    background-color: #cecece;
+    color: #333;
+}
+
+.openHoursTable td {
+    background-color: #fff;
+}
+
+.openHoursTable input[type="time"] {
+    border: 1px solid #ccc;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #f4f4f4;
+    cursor: not-allowed;
+}
+
+.openHoursTable input[type="time"]:read-only {
+    background-color: #f4f4f4;
+    cursor: default;
+}
+
+.openHoursTable input[type="time"]:not(:read-only) {
+    background-color: #fff;
+    cursor: text;
+}
+
+.openHoursTable span {
+    font-weight: bold;
+    color: #888;
+}
+
+/* Ensure time inputs appear in the same line */
+.inlineTimeInputs {
+    display: flex;
+    align-items: center;
+}
+
+.inlineTimeInputs input[type="time"] {
+    margin-right: 10px;
+    /* Add some space between open and close inputs */
+    width: 100px;
+    /* Adjust the width of time inputs */
+}
+
+.inlineTimeInputs span {
+    margin-right: 10px;
+}
+
+.editButton,
+.cancelButton,
+.saveButton,
+.openButton,
+.closedButton {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.editButton {
+    background-color: #7700ff;
+    color: white;
+}
+
+.editButton:hover {
+    background-color: #5400b3;
+}
+
+.cancelButton {
+    margin-left: 10px;
+    background-color: #dc3545;
+    color: white;
+}
+
+.cancelButton:hover {
+    background-color: #c82333;
+}
+
+.saveButton {
+    background-color: #00dd34;
+    color: white;
+}
+
+.saveButton:hover {
+    background-color: #00cf2d;
+}
+
+.openButton {
+    background-color: #ffc107;
+    color: black;
+}
+
+.openButton:hover {
+    background-color: #e0a800;
+}
+
+.closedButton {
+    background-color: #6c757d;
+    color: white;
+}
+
+.closedButton:hover {
+    background-color: #5a6268;
+}

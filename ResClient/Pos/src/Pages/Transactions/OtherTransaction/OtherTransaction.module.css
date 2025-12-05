@@ -1,0 +1,77 @@
+/* TransactionPage.module.css */
+.container {
+    padding: 20px;
+    background-color: white;
+    min-height: 90vh;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  
+  .dateFilters {
+    display: flex;
+    align-items: center;
+  }
+  
+  .dateFilters label {
+    margin-right: 10px;
+  }
+  
+  .transactionTable {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .transactionTable th, .transactionTable td {
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .transactionTable th {
+    background-color: #f9f9f9;
+  }
+  
+  .income {
+    color: green;
+  }
+  
+  .expense {
+    color: red;
+  }
+  
+  .dateDisplay {
+    cursor: pointer;
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  .datePickerModal {
+    position: absolute;
+    top: 50px;  /* Adjust positioning as needed */
+    left: 20px;
+    z-index: 1000;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .closeDatePicker {
+    margin-top: 10px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 5px 10px;
+  }
+  
+  .closeDatePicker:hover {
+    background-color: #ff1a1a;
+  }
+  

@@ -1,0 +1,33 @@
+.buttonContainer {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.cancelButton, .saveButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 48%;
+}
+
+.cancelButton {
+  background-color: #d80e00;
+  color: white;
+}
+
+.cancelButton:hover {
+  background-color: #ff1e1e;
+}
+
+.saveButton {
+  background-color: #00b106;
+  color: white;
+}
+
+.saveButton:hover {
+  background-color: #00d60b;
+}

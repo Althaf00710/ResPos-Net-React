@@ -1,0 +1,14 @@
+.addressSection {
+    display: flex;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    color: #C59D5F;
+    font-size: 1.5rem;
+    justify-content: center;
+}
+
+.addressSection img {
+    margin-right: 10px;
+    height: 30px;
+    width: auto;
+}

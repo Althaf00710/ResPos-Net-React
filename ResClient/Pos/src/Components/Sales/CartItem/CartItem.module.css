@@ -1,0 +1,99 @@
+.cartItem {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  background-color: white;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+
+.cartItemDetails {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.cartItemName {
+  font-size: 1em;
+  font-weight: 300;
+  margin-bottom: 3px;
+}
+
+.cartItemControls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.cartItemPrice {
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.cartItemQuantity {
+  display: flex;
+  align-items: center;
+}
+
+.cartItemButton {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.cartItemButtonImage {
+  height: 20px;
+  width: 20px;
+}
+
+.minus {
+  background-color: #ff4d4d; /* Red background for minus button */
+}
+
+.plus {
+  background-color: #28a74e; /* Green background for plus button */
+}
+
+.minus:hover {
+  background-color: #e03d2b;
+}
+
+.plus:hover {
+  background-color: #218838;
+}
+
+.cartItemQuantityInput {
+  width: 20px;
+  text-align: center;
+  margin: 0 5px;
+  -moz-appearance: textfield;
+  height: 10px;
+}
+
+.cartItemQuantityInput::-webkit-outer-spin-button,
+.cartItemQuantityInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.cartItemRemove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.cartItemRemoveImage {
+  height: 27px;
+  width: auto;
+}
+

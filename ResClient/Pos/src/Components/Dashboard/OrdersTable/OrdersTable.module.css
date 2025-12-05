@@ -1,0 +1,35 @@
+.ordersTable {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: 'Poppins';
+}
+
+.ordersTable th, .ordersTable td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.ordersTable th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Alignments */
+.ordersTable .center {
+    text-align: center; /* Center align */
+}
+
+.ordersTable .right {
+    text-align: right; /* Right align */
+}
+
+.ordersTable tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.ordersTable tr:hover {
+    background-color: #ddd;
+}

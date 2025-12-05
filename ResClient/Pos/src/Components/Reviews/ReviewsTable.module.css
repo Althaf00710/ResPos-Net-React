@@ -1,0 +1,78 @@
+/* styles for the reviews table */
+.reviewsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    border-radius: 10px; /* Rounded corners */
+    overflow: hidden; /* Ensure that the corners are rounded */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Adding shadow */
+    font-family: 'Poppins';
+}
+
+.reviewsTable th,
+.reviewsTable td {
+    border: 1px solid #e5e7eb;
+    padding: 0.5rem;
+    text-align: center; /* Center align table data */
+}
+
+.reviewsTable th {
+    background-color: #2196f3; /* Custom blue color */
+    color: white;
+    text-align: center; /* Center align table headings */
+}
+
+.reviewsTable tr:nth-child(even) {
+    background-color: #f3f4f6; /* Light gray for even rows */
+}
+
+.reviewsTable tr:hover {
+    background-color: #f9fafb; /* Light gray on hover */
+}
+
+/* Star styles */
+.filledStar,
+.emptyStar {
+    font-size: 1.5rem; /* Increase star size */
+}
+
+/* Star styles */
+.filledStar {
+    color: gold; /* Color for filled stars */
+}
+
+.emptyStar {
+    color: lightgray; /* Color for empty stars */
+}
+
+/* Flexbox container for charts */
+.chartContainer {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem; 
+    font-family: 'Poppins';
+}
+
+/* Individual chart styling */
+.chartItem {
+    width: 45%; /* Ensure each chart takes up about half of the container */
+}
+
+.ReviewButton {
+    background-color: #5e0fb2;
+    font-family: 'Poppins';
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.ReviewButton:hover {
+    background-color: #7105e5;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    bottom: 1px;
+}

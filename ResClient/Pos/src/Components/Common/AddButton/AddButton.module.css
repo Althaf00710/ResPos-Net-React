@@ -1,0 +1,13 @@
+.addButton {
+    padding: 10px 20px;
+    background-color: #020043;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.addButton:hover {
+    background-color: #333;
+}

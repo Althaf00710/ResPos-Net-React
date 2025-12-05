@@ -1,0 +1,22 @@
+.customerReviews {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin: 0px 20px;
+}
+
+.customerReviews h2 {
+    font-size: 2rem;
+    margin: 15px 0px;
+    color: #ce2e20;
+    font-weight: 500;
+}
+
+.customerReviews p {
+    font-size: 1.5rem;
+    color: #333;
+    transition: opacity 1s ease-in-out;
+}

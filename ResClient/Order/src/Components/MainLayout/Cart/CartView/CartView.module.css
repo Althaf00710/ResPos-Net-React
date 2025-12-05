@@ -1,0 +1,21 @@
+/* CartView.module.css */
+.cartItems {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1; /* Allow the cart items to take up available space */
+}
+
+.checkoutBtnContainer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.cartView {
+  padding: 10px;
+}
+
+.cartView center h2 {
+  margin: 5px 0px;
+}

@@ -1,0 +1,14 @@
+.tableItemImg {
+    width: 50px;
+    height: auto;
+}
+
+.actionButtons {
+    
+    gap: 10px;
+}
+
+tbody {
+    font-family: 'Poppins';
+    font-weight: 400;
+}

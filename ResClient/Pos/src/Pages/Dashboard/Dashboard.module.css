@@ -1,0 +1,92 @@
+.dashboard {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-height: 90vh;
+}
+
+.dashboardHeader {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Poppins", Arial;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #303030;
+}
+
+.dashboardHeader h1 {
+    margin: 0;
+}
+
+.dashboardContent {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.chartsContainer {
+    display: flex;
+    flex-direction: row; 
+    gap: 20px;
+    margin-top: 40px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.chartSection {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    width: 100%; 
+}
+
+.chartSection h5 {
+    margin-bottom: 10px;
+    color: #06005a;
+    font-weight: 500;
+    font-size: larger;
+}
+
+.ordersContainer {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ordersContainer h3 {
+    font-family: "Poppins", Arial;
+    color: #001a63;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+@media (min-width: 900px) {
+    .dashboardContent {
+        justify-content: space-between;
+    }
+
+    .chartsContainer {
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 899px) {
+    .dashboardContent {
+        justify-content: center;
+    }
+
+    .chartsContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 599px) {
+    .dashboardContent {
+        max-width: 90%;
+    }
+}

@@ -1,0 +1,47 @@
+#totalSales {
+    border-bottom: #8509d3 3px solid;
+}
+
+#totalOrders {
+    border-bottom: #24b2e2 3px solid;
+}
+
+#totalExpense {
+    border-bottom: #ffd53e 3px solid;
+}
+
+#customerReviews {
+    border-bottom: #df2d39 3px solid;
+}
+
+#totalSalesBtn {
+    background-color: #ac24e2;
+}
+
+#totalOrdersBtn {
+    background-color: #24b2e2;
+}
+
+#totalExpenseBtn {
+    background-color: #ffd53e;
+}
+
+#customerReviewsBtn {
+    background-color: #df2d39;
+}
+
+#totalSalesBtn:hover {
+    background-color: #c04eec;
+}
+
+#totalOrdersBtn:hover {
+    background-color: #26bff2;
+}
+
+#totalExpenseBtn:hover {
+    background-color: #ffd129;
+}
+
+#customerReviewsBtn:hover {
+    background-color: #fb3441;
+}

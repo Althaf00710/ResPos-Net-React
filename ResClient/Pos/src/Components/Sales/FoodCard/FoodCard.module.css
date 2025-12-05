@@ -1,0 +1,102 @@
+.card {
+    position: relative;
+    min-width: 120px;
+    width: 10%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 180px; /* Adjusted height to ensure all cards have the same height */
+    height: 10vh;
+    cursor: pointer; /* Change the cursor to pointer */
+    user-select: none; /* Prevent text selection */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.imageContainer {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-top: 70%;
+    overflow: visible;
+    display: flex;
+    justify-content: center;
+}
+
+.foodImage {
+    position: absolute;
+    top: -40%;
+    width: 90%;
+    height: auto;
+    user-select: none; /* Prevent image selection */
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.foodName {
+    font-size: 1rem;
+    margin: 10px 0;
+    font-weight: 600;
+    user-select: none; /* Prevent text selection */
+}
+
+.price {
+    font-size: 1.1rem;
+    color: #000000;
+    font-weight: bold;
+    margin: 0;
+    user-select: none; /* Prevent text selection */
+}
+
+.stock {
+    font-size: 1rem;
+    color: #666;
+    margin: 10px;
+    user-select: none; /* Prevent text selection */
+}
+
+.addToCart {
+    background-color: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 10px;
+}   
+
+.addToCart:hover {
+    background-color: #ce2e20;
+}
+
+.addToCart:active {
+    background-color: #fb5745;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+}

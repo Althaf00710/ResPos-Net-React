@@ -1,0 +1,78 @@
+.usersPage__container {
+    width: 97.5%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-height: 91vh;
+}
+
+.usersPage__header {
+    margin-bottom: 0px 0px 20px 0px;
+}
+
+.usersPage__filter {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.usersPage__filterButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.usersPage__filterButton:hover {
+    background-color: #0056b3;
+}
+
+.usersPage__filterSelect {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+.usersPage__table {
+    width: 100%;
+    border-collapse: collapse;
+    color: black;
+}
+
+.usersPage__tableTh, .usersPage__tableTd {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.usersPage__tableTh {
+    background-color: #007bff;
+    color: white;
+}
+
+.usersPage__tableTr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.usersPage__tableTr:hover {
+    background-color: #ddd;
+}
+
+.usersPage__viewButton, .usersPage__editButton, .usersPage__deleteButton {
+    background-color: #007bff;
+    color: #fefefe;
+    font-weight: 700;
+    border: 0;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.usersPage__deleteButton {
+    background-color: #ff0000;
+}

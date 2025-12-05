@@ -1,0 +1,52 @@
+.searchContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    gap: 8%;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(94, 94, 94, 0.22);
+    overflow: hidden;
+}
+
+.searchBarWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 75%;
+}
+
+.searchDropdownWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 15%;
+}
+
+.searchBar {
+    width: 100%;
+    padding: 10px 40px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 20px;  
+    background-color: rgb(245, 245, 245);
+}
+
+.cuisineDropdown {
+    width: 100%;
+    padding: 10px 0px 10px 40px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-family: 'Gilda Display';
+}
+
+.searchIcon {
+    position: absolute;
+    left: 5px;
+    font-size: 20px;
+    color: #999;
+}

@@ -1,0 +1,110 @@
+.ordersTableContainer {
+    margin-top: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.ordersTable {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ordersTable th,
+.ordersTable td {
+    padding: 0.5rem;
+    border: 1px solid #e5e7eb;
+}
+
+.ordersTable th {
+    background-color: #f1f5f9;
+}
+
+.ordersTableRow:hover {
+    background-color: #f9fafb;
+}
+
+.ordersTable td:nth-child(2) {
+    text-align: right;
+    padding-right: 15px;
+}
+
+.ordersTable td:nth-child(5) {
+    text-align: center;
+}
+
+.ordersTable td:nth-child(3) {
+    text-align: center;
+}
+
+.ordersTable td:nth-child(4) {
+    text-align: center;
+}
+
+.ordersTable td:nth-child(6) {
+    text-align: center;
+}
+
+.noOrdersMessage {
+    text-align: center;
+    padding: 1rem;
+    color: #6b7280;
+}
+
+.closeButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background-color: transparent;
+    color: #6b7280;
+    padding: 3px 5px;
+}
+
+.closeButton:hover {
+    background-color: #6b7280;
+    color: black;
+}
+
+.modalTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.orderItemsContainer {
+    padding: 0.75rem;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    margin-top: 0.5rem;
+}
+
+.orderItem {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.toggleButton {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+.toggleButton:hover {
+    background-color: #2980b9;
+}
+
+.statusText {
+    display: inline-block;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+}

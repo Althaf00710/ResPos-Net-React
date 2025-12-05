@@ -1,0 +1,13 @@
+.chart {
+    flex: 1;
+    min-width: 400px; /* Increased minimum width */
+    max-width: 1000px;
+    position: relative;
+    height: 500px; /* Increased height */
+    background-color: rgb(255, 255, 255);
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+}

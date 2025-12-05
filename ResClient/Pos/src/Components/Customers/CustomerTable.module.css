@@ -1,0 +1,75 @@
+.customerTableContent {
+    min-width: 100%; /* min-w-full */
+    background-color: white; /* bg-white */
+    border: 1px solid #e5e7eb; /* border-gray-200 */
+    border-radius: 0.5rem; /* rounded-lg */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Added shadow effect */
+    overflow: hidden; /* Prevent overflow for rounded corners */
+}
+
+.customerTableHeader {
+    background-color: #2196f3; /* Custom blue color */
+}
+
+.customerTableHeaderCell {
+    padding: 0.5rem 1rem; /* py-2 px-4 */
+    border-bottom: 1px solid #e5e7eb; /* border-b border-gray-200 */
+    color: white; /* text-white */
+    text-align: left; /* text-left */
+}
+
+.customerTableRow {
+    background-color: white; /* bg-white */
+}
+
+.customerTableRow:hover {
+    background-color: #f9fafb; /* hover:bg-gray-50 */
+}
+
+.customerTableRow:nth-child(odd) {
+    background-color: #f3f4f6; /* bg-gray-100 */
+}
+
+.customerTableCell {
+    padding: 0.5rem 1rem; /* py-2 px-4 */
+    border-bottom: 1px solid #e5e7eb; /* border-b border-gray-200 */
+    color: #4b5563; /* text-gray-700 */
+}
+
+.customerAddressCount,
+.customerOrdersCount {
+    text-align: center; /* text-center */
+    cursor: pointer; /* cursor-pointer */
+    color: #003fa3;
+    font-weight: 600;
+}
+
+.noCustomersMessage {
+    padding: 1rem; /* py-4 px-4 */
+    text-align: center; /* text-center */
+    color: #6b7280; /* text-gray-500 */
+}
+
+.viewOrderButton {
+    margin-left: 1rem; /* ml-4 */
+    color: #3b82f6; /* text-blue-500 */
+    background: none; /* No background */
+    border: none; /* No border */
+    cursor: pointer; /* Pointer cursor */
+}
+
+.searchInput {
+    margin-bottom: 1rem; /* Adds space between the search bar and table */
+    padding: 0.5rem;
+    border: 1px solid #e5e7eb; /* Matches table border */
+    border-radius: 0.25rem;
+    width: 93%;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.searchBarContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}

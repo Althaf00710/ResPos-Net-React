@@ -1,0 +1,30 @@
+.infoCards {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px 0;
+    text-align: center;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    max-width: 350px;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 50%;
+    border-radius: 8px;
+  }
+  
+  .card h3 {
+    font-size: 1.9em;
+    margin: 5px 0;
+    color: goldenrod;
+    font-family: 'Tangerine';
+  }
+  
+  .card p {
+    font-size: 1em;
+    color: #666;
+  }
+  

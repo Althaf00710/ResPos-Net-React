@@ -1,0 +1,89 @@
+.generalDetails {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', -apple-system;
+}
+
+.generalDetails h2 {
+    text-align: center;
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.generalDetailsForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.formGroup {
+    margin-bottom: 15px;
+}
+
+.formGroup label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.formGroup input {
+    width: 95%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    transition: background-color 0.3s;
+}
+
+.formGroup input.readOnly {
+    background-color: #f4f4f4;
+    cursor: not-allowed;
+}
+
+.editButton,
+.cancelButton,
+.saveButton {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    width: 100px;
+    margin-right: 10px;
+}
+
+.editButton {
+    background-color: #7700ff;
+    color: white;
+}
+
+.editButton:hover {
+    background-color: #5400b3;
+}
+
+.saveButton {
+    background-color: #00dd34;
+    color: white;
+}
+
+.saveButton:hover {
+    background-color: #00cf2d;
+}
+
+.cancelButton {
+    background-color: #dc3545;
+    color: white;
+}
+
+.cancelButton:hover {
+    background-color: #c82333;
+}

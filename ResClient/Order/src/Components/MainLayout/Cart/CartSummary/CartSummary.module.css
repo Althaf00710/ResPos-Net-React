@@ -1,0 +1,31 @@
+/* CartSummary.module.css */
+.cartSummary {
+  margin-top: 20px;
+  padding-top: 20px;
+  font-family: "Lora", serif;
+}
+
+.cartSummaryTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.cartSummaryCell {
+  padding: 10px;
+  border: none;
+  text-align: left;
+}
+
+.cartSummaryCell , .cartSummaryCellRight {
+  padding: 14px;
+}
+
+.cartSummaryCellRight {
+  text-align: right;
+}
+
+.cartSummaryRowOdd {
+  background-color: #161616;
+}

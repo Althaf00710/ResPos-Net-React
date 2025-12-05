@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@500&family=EB+Garamond:ital@1&family=Jost:wght@300&family=Libre+Franklin&family=Poiret+One&family=Quicksand&family=Rubik&family=Teachers:ital,wght@0,500;1,500&display=swap');
+
+.loginBody {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    background-color: rgb(14, 14, 14);
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: stretch; /* Allow the items to stretch to full height */
+}
+
+.loginContainer {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.loginSlogan {
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(223, 223, 223);
+    font-size: 6rem;
+    font-family: "Teachers", sans-serif;
+    user-select: none;
+    padding-left: 5%; 
+    background-color: #030303;
+}
+
+.loginBackground {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #00d1d8, #4200ac, #005cc5, #0070bb);
+    background-size: 400% 400%;
+    animation: loginGradientAnimation 5s ease infinite;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    height: 100%; /* Ensure full height */
+}
+
+@keyframes loginGradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.loginContent {
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Ensure it fills the container */
+    height: 100vh;
+}
+
+.loginHeading {
+    color: #d4d4d4;
+    font-size: 3rem;
+    font-family: "Teachers", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    user-select: none;
+}
+
+.loginInputGroup {
+    margin-bottom: 20px;
+}
+
+.loginInput,
+.loginSubmit,
+.loginEmail {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: #fff;
+    align-items: center;
+}
+
+.loginSubmit {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 5%;
+    background-color: #6d6d6d81;
+}
+
+.loginSubmit:hover {
+    background-color: #6d6d6d;
+}
+
+.loginCircle {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(27, 21, 90);
+    animation: loginFloatAnimation 6s infinite alternate;
+    z-index: -2;
+}
+
+.loginCircle::before,
+.loginCircle::after {
+    content: '';
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background-color: rgba(11, 0, 105, 0.3);
+    animation: loginFloatAnimation 5s infinite alternate;
+    z-index: -2;
+}
+
+.loginCircle::before {
+    top: -80px;
+    left: 0;
+}
+
+.loginCircle::after {
+    bottom: -80px;
+    right: 0;
+}
+
+@keyframes loginFloatAnimation {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    50% {
+        transform: translateY(-20px) translateX(20px);
+    }
+    100% {
+        transform: translateY(0) translateX(0);
+    }
+}
+
+.loginFormHr {
+    width: 80%;
+}
+
+.registerText {
+    color: wheat;
+    font-family: "Teachers", sans-serif;
+}
+
+.sloganText {
+    color: rgb(223, 223, 223);
+    font-size: 6rem;
+    font-family: "Teachers", sans-serif;
+    animation: loginChange 3s infinite alternate;
+    user-select: none;
+}
+
+@keyframes loginChange {
+    0% {
+        opacity: 0;
+    }
+    13%, 50%, 87% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+.loginFormLink {
+    color: wheat;
+    font-family: "Teachers", sans-serif;
+    font-size: 1em;
+    text-decoration: none;
+}
+
+.loginFormText,
+.forgotPasswordText {
+    color: white;
+    font-family: "Teachers", sans-serif;
+}
+
+.backButton {
+    color: wheat;
+    font-family: "Teachers", sans-serif;    
+    background: none;
+    border: none;
+    font-size: 1em;
+}

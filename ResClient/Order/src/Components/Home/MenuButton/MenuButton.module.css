@@ -1,0 +1,37 @@
+.menuButton {
+    appearance: none;
+    background-color: #6b0c0c;
+    border: none;
+    border-radius: 10px;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+    user-select: none;
+  }
+  
+  .menuButton img {
+    margin-right: 8px;
+  }
+  
+  .menuButton:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+    transform: translateY(-2px);
+    background-color: #0000009f;
+  }
+  
+  .menuButton:active {
+    box-shadow: none;
+    transform: translateY(0);
+  }
+  

@@ -1,0 +1,190 @@
+.preOrdersContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    min-width: 97.5%;
+    min-height: 91vh;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.preOrdersContainer h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.datePicker {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.dateText {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    transition: background-color 0.3s ease;
+}
+
+.dateText:hover {
+    background-color: #e0e0e0;
+}
+
+.datePickerModal {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.orderTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.orderTable th, .orderTable td {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.orderTable th {
+    background-color: #f7f7f7;
+}
+
+.orderTable td {
+    vertical-align: middle;
+}
+
+.orderTable button {
+    padding: 6px 12px;
+    background-color: #4bc0c0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.orderTable button:hover {
+    background-color: #37a2eb;
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 100%;
+    z-index: 1000;
+}
+
+.detailsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.detailsTable th, .detailsTable td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.detailsTable th {
+    background-color: #f7f7f7;
+}
+
+.detailsTable td {
+    vertical-align: middle;
+}
+
+.modal button {
+    padding: 8px 16px;
+    background-color: #ff6384;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.modal button:hover {
+    background-color: #ff4a6e;
+}
+
+/* Filter Styles */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.searchInput {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 180px;
+    margin-right: 10px;
+}
+
+.filters .dropdown {
+    margin-right: 10px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.dropdown label {
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.status {
+    padding: 5px 10px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  /* Different text colors for each status */
+  .pending {
+    color: #f0ad4e; /* Orange */
+  }
+  
+  .confirmed {
+    color: #5bc0de; /* Light Blue */
+  }
+  
+  .preparing {
+    color: #5bc85c; /* Green */
+  }
+  
+  .serving {
+    color: #f39c12; /* Dark Yellow */
+  }
+  
+  .done {
+    color: #4cae4c; /* Dark Green */
+  }

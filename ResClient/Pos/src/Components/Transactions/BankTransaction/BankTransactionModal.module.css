@@ -1,0 +1,81 @@
+.btm_modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.btm_modalContent {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btm_label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.btm_inlineGroup {
+  display: flex;
+  justify-content: space-between; /* Distribute space evenly */
+  gap: 10px; /* Add gap between fields */
+}
+
+.btm_inlineField {
+  flex: 1; /* Make fields flexible */
+}
+
+.btm_input,
+.btm_select,
+.btm_textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+.btm_textarea {
+  height: 80px;
+}
+
+.btm_modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btm_submitButton {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btm_cancelButton {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.btm_inputError {
+  border: 1px solid red; /* Highlight error input with a red border */
+}
+
+.btm_errorText {
+  color: red; /* Error text styling */
+}

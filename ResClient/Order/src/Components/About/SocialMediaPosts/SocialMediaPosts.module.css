@@ -1,0 +1,43 @@
+.socialMediaPosts {
+    text-align: center;
+    margin: 20px auto;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    width: 98%;
+    border-radius: 10px;
+    background-color: aliceblue;
+  }
+  
+  .socialMediaPosts h2 {
+    margin-bottom: 20px;
+  }
+  
+  .videoGrid {
+    display: flex;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    justify-content: center;
+    align-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .videoWrapper {
+    width: 100%;
+    max-width: 560px; /* Adjust to your preferred video width */
+  }
+  
+  @media (max-width: 1024px) {
+    .videoGrid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .videoGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

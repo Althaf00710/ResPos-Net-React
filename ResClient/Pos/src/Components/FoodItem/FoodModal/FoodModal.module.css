@@ -1,0 +1,106 @@
+.foodModal__modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5); /* Increased opacity for more focus on modal */
+    animation: fadeIn 0.3s ease-in-out; /* Add a fade-in animation */
+}
+
+.foodModal__modalContent {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.4s ease-in-out; /* Add a slide-in animation */
+}
+
+.foodModal__close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #999;
+    font-size: 20px;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+
+.foodModal__close:hover {
+    color: #333;
+}
+
+.foodModal__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foodModal__h2 {
+    margin: 10px 0px;
+}
+
+.foodModal__table {
+    width: 100%;
+}
+
+.foodModal__input,
+.foodModal__textarea,
+.foodModal__select {
+    width: 100%;
+    padding: 6px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    transition: border-color 0.2s ease-in-out;
+    background-color: #f9f9f9;
+}
+
+.foodModal__input:focus,
+.foodModal__textarea:focus,
+.foodModal__select:focus {
+    outline: none;
+    border-color: #0066cc;
+    background-color: #fff;
+}
+
+.foodModal__textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 50px;
+    width: 97%;
+}
+
+.foodModal__button {
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.foodModal__button:hover {
+    background-color: #0056b3;
+}
+
+/* Adding animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-20px); }
+    to { transform: translateY(0); }
+}

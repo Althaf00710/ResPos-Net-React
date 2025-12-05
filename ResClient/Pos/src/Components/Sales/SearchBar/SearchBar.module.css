@@ -1,0 +1,51 @@
+.searchContainer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    gap: 8%;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.searchBarWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 75%;
+}
+
+.searchDropdownWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 15%;
+}
+
+.searchBar {
+    width: 90%;
+    padding: 10px 40px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: rgb(245, 245, 245);
+}
+
+.cuisineDropdown {
+    width: 100%;
+    padding: 10px 0px 10px 40px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-family: 'Gilda Display';
+}
+
+.searchIcon {
+    position: absolute;
+    left: 10px; /* Adjusted for better spacing from the input field */
+    top: 50%; /* Position the icon at 50% from the top */
+    transform: translateY(-50%); /* Shift the icon vertically to center it */
+    font-size: 20px;
+    color: #999;
+}

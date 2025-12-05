@@ -1,0 +1,16 @@
+.deleteBtn {
+    background-color: rgb(209, 0, 0);
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+}
+
+.deleteBtn:hover {
+    background-color: rgb(232, 0, 0);
+}
+
+.deleteBtn img {
+    width: 16px;
+    height: auto;
+}

@@ -1,0 +1,87 @@
+.foodSection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 100vh; */
+    background: url('./foodbg.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 0 0 0 20px;
+}
+
+.foodDescription {
+    flex: 1;
+    margin-right: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.foodDescription h1 {
+    color:#171717;
+    font-family: "Poppins", sans-serif;
+    font-size: 2.7em;
+    margin-bottom: 20px;
+}
+
+.highlight {
+    color: rgb(194, 0, 0);
+    font-size: 2em;
+    font-family: "Cookie", cursive;
+}
+
+.foodDescription p {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.foodButtons {
+    display: flex;
+    gap: 10px;
+}
+
+.menuButton {
+    appearance: none;
+    background-color: #6b0c0c;
+    border: none;
+    border-radius: 10px;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: flex;
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 5px 20px;
+    align-items: center;
+}
+
+.menuButton img {
+    margin-right: 8px;    
+}
+
+.menuButton:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+    transform: translateY(-2px);
+}
+
+.foodImage {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.foodImage img {
+    max-width: 100%;
+    transition: transform 0.3s ease;
+    animation: fade 5s infinite;
+}
+
+@keyframes fade {
+    0%, 100% { opacity: 0.2; }
+    20%, 80% { opacity: 1; }
+}
+
+.foodImage img:hover {
+    transform: scale(1.05);
+}

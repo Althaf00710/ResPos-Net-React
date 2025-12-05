@@ -1,0 +1,22 @@
+.splitSection {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+  align-content: center;
+  backdrop-filter: blur(3px);
+  background-color: rgba(24, 24, 24, 0.26);
+  }
+  
+  .splitSection > * {
+    flex: 1;
+  }
+  
+  @media (max-width: 768px) {
+    .splitSection {
+      flex-direction: column;
+    }
+  }
+  

@@ -1,0 +1,17 @@
+.infoItem {
+    text-align: center;
+    flex: 1;
+    margin: 10px;
+    font-family: "Poppins", sans-serif;
+}
+
+.infoItem img {
+    max-width: 80px;
+    margin-bottom: 10px;
+}
+
+.infoItem p {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 5px 0px;
+}

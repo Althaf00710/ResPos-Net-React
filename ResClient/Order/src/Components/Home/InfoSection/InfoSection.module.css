@@ -1,0 +1,8 @@
+.infoSection {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #f5f5f5;
+    flex-wrap: wrap;
+    align-content: center;
+}

@@ -1,0 +1,25 @@
+.aboutUsText {
+    max-width: 800px;
+    margin: 40px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.aboutUsText h1 {
+    font-size: 2.5em;
+    margin: 0px;
+    color: #C59D5F; /* Add color for the main heading */
+    font-family: "Tangerine", cursive; /* Use a different font for a unique look */
+}
+
+.aboutUsText h2 {
+    font-size: 24px;
+    margin: 0px;
+    color: #777; /* Subheading color */
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+}

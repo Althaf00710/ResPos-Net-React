@@ -1,0 +1,33 @@
+.chargesContainer {
+    padding: 20px;
+}
+
+.inputGroup {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+.editButton {
+    padding: 10px 10px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    width: 100px;
+    margin-right: 10px;
+    background-color: #7700ff;
+    color: white;
+}
+
+.editButton:hover {
+    background-color: #5400b3;
+}

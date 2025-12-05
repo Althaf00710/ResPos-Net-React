@@ -1,0 +1,25 @@
+.container {
+  padding: 20px;
+  background-color: white;
+  min-height: 90vh;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .bankAccountsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  .bankAccountsTable th, 
+  .bankAccountsTable td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+  }
+  
+  .bankAccountsTable th {
+    background-color: #f4f4f4;
+  }
+  

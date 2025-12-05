@@ -1,0 +1,79 @@
+.header {
+  font-family: "Josefin Sans", sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  background-color: transparent;
+  color: white;
+  z-index: 1000;
+  transition: background-color 0.3s;
+}
+
+.stickyHeader {
+  background-color: rgba(0, 0, 0, 0.699); 
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(9.9px);
+  -webkit-backdrop-filter: blur(9.9px);
+}
+
+.logoHeader {
+  max-height: 50px;
+  -webkit-filter: invert(100%); /* Safari/Chrome */
+  filter: invert(100%);
+}
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+}
+
+.navLink {
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s;
+}
+
+.activeNavLink {
+  text-decoration: underline;
+  color:rgb(255, 255, 255); 
+  font-weight: 600;
+}
+
+.navLink:hover {
+  font-weight: 600;
+}
+
+.loginButtonContainer {
+  display: flex;
+  align-items: center; /* Align items vertically in the center */
+  gap: 20px; /* Add space between the image and the button */
+}
+
+.loginButton {
+  font-family: "Poppins", serif;
+  font-size: 15px;
+  background-color: rgba(153, 1, 26, 0.699);
+  color: white;
+  border: none;
+  padding: 5px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+}
+
+.cartIcon {
+  cursor: pointer;
+  height: 20px;
+  width: auto;
+}
+
+.loginButton:hover {
+  background-color: #777;
+}

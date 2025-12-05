@@ -1,0 +1,65 @@
+.fullscreenVideo {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.fullscreenVideo video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlayText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    user-select: none; /* Prevent text selection */
+}
+
+.overlayText h1, .overlayText p {
+    opacity: 0;
+    animation: fadeInOut 6s infinite;
+}
+
+.overlayText h1 {
+    font-family: "Cookie", cursive;
+    font-weight: 400;
+    font-size: 5em;
+    margin: 5px 0px;
+}
+
+.overlayText p {
+    font-size: 2em;
+    color: rgb(194, 0, 0);
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    margin: 5px 0px;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0; }
+    25%, 75% { opacity: 1; }
+}
+
+.buttons {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.overlayText, .overlayText * {
+    user-select: none; 
+}

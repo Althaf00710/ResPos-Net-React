@@ -1,0 +1,70 @@
+.customerDetails {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .customerGeneral h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .customerGeneral p {
+    margin: 5px 0;
+  }
+  
+  .addressesContainer ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    margin: 10px 0;
+  }
+  
+  .ordersContainer {
+    margin-top: 20px;
+  }
+  
+  .modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .modal {
+    background: #1b1b1b;
+    padding: 20px;
+    border-radius: 8px;
+    width: 400px;
+  }
+  
+  .modalContent form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .modalContent label {
+    margin-bottom: 10px;
+  }
+  
+  .closeButton {
+    background: none;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+    left: 95%;
+    color: #f9f9f9;
+    font-weight: 600;
+  }
+  

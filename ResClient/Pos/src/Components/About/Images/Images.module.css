@@ -1,0 +1,76 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; 
+    background-color: rgb(243, 243, 243);
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    font-family: 'Poppins';
+}
+
+.imageSection {
+    text-align: center;
+    width: 45%; 
+    background-color: rgb(243, 250, 255);
+    border-radius: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.image {
+    width: 200px;
+    height: 200px;
+    object-fit:contain; 
+}
+
+.editButton,
+.uploadButton,
+.cancelButton {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    width: 100px;
+    margin-right: 10px;
+}
+
+.uploadButton {
+    background-color: #00dd34; 
+}
+
+.cancelButton {
+    background-color: #dc3545; 
+}
+
+.editButton {
+    background-color: #7700ff;
+    color: white;
+    display: block;
+}
+
+.editButton:hover {
+    background-color: #5400b3;
+}
+
+.uploadButton:hover {
+    background-color: #00cf2d;
+}
+
+.cancelButton:hover {
+    background-color: #c82333;
+}
+
+.uploadSection {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-around;
+}
+
+.uploadSection input[type="file"] {
+    width: 50%;
+}

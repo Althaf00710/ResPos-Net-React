@@ -1,0 +1,106 @@
+.modalOverlay {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%); /* This centers the modal horizontally */
+    width: 30%;
+    background-color: rgba(0, 0, 0, 0.0);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 5000; 
+}
+
+.modalContent {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+    color: black;
+    box-shadow: 0px -4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.closeButton {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.orderItems ul {
+    list-style: none;
+    padding: 0;
+    justify-content: space-between;
+}
+
+.orderItems li {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(219, 219, 219);
+    padding: 10px;
+    border-radius: 10px;
+    border-left: 5px solid rgb(226, 0, 0);
+    font-family: 'Poppins';
+    font-weight: 500;
+}
+
+.totalPrice {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+.reviewSection {
+    margin-top: 20px;
+    border-top: 1px solid rgb(219, 219, 219);
+    padding-top: 15px;
+}
+
+.reviewSection h4 {
+    margin-bottom: 10px;
+}
+
+.reviewSection label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.reviewSection input[type="number"],
+.reviewSection textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid rgb(200, 200, 200);
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-top: 5px; /* Add space between label and input */
+}
+
+.reviewSection textarea {
+    resize: none; /* Disable resizing for the textarea */
+    height: 80px; /* Set a fixed height for the textarea */
+}
+
+.submitReviewButton {
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: rgb(0, 123, 255);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.submitReviewButton:hover {
+    background-color: rgb(0, 105, 217); /* Darker shade on hover */
+}
+
+.submitReviewButton:disabled {
+    background-color: rgb(200, 200, 200); /* Gray out when disabled */
+    cursor: not-allowed;
+}

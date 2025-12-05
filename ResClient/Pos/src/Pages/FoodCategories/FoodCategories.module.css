@@ -1,0 +1,33 @@
+.foodCategoriesContainer {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  min-height: 90vh;
+}
+
+.foodCategoriesHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.foodCategoriesTitle {
+  color: black;
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.foodCategoriesList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

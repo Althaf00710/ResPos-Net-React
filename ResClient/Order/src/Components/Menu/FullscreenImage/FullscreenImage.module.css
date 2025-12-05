@@ -1,0 +1,43 @@
+.fullscreenImage {
+    height: 50vh;
+    width: 100%;
+    background-image: url('./menus-slide.webp');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.overlayContent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+}
+
+.overlayContent h1 {
+    font-size: 5.5em;
+    margin-bottom: 20px;
+    font-family: "Tangerine", cursive;
+    color: #C59D5F;
+}
+
+.overlayContent p {
+    font-size: 1.2em;
+    font-family: "Poppins", sans-serif;   
+}
+
+.overlayContent p span {
+    color: rgb(238, 0, 0);
+}
+
+@media (max-width: 768px) {
+    .overlayContent h1 {
+        font-size: 40px;
+    }
+
+    .overlayContent p {
+        font-size: 18px;
+    }
+}

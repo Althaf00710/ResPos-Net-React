@@ -1,0 +1,162 @@
+.customerDetails {
+    background-color: #1d1d1dad;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(150, 150, 150, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 70px auto 20px auto;
+    max-width: 95%;
+    font-family: 'Poppins';
+    
+}
+
+.customerGeneral h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    gap: 15px;
+}
+
+.nameicon {
+    color: rgb(157, 24, 0);
+}
+
+.nameicon:hover {
+    color: rgb(201, 30, 0);
+    cursor: pointer;
+}
+
+.customerGeneral h2 .name {
+    margin-right: 10px;
+}
+
+.customerGeneral p {
+    margin: 5px 0;
+}
+
+.addressesContainer {
+    margin-top: 20px;
+}
+
+.addressesContainer ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+.ordersContainer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.modalContent form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modalContent label {
+    margin-bottom: 10px;
+}
+
+.authInput {
+    width: 94%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.blueButton {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, rgba(56, 164, 189, 1) 0%, rgba(43, 123, 255, 1) 50%, rgba(174, 101, 238, 1) 100%);
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-family: 'Poppins';
+}
+
+.blueButton:hover {
+    background: linear-gradient(90deg, rgba(43, 123, 255, 1) 0%, rgba(174, 101, 238, 1) 50%, rgba(56, 164, 189, 1) 100%);
+}
+
+.customerAddressbar {
+    background-color: #282828;
+    display: flex;
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 450px;
+    width: calc(max-content + 100px);
+    justify-content: space-around;
+    align-items: center;
+}
+
+.customerAddressbar:hover {
+    background-color: #3d3d3d;
+    position: relative;
+    bottom: 2px;
+}
+
+.editColor {
+    color: rgb(157, 24, 0);
+    cursor: pointer;
+}
+
+.editColor:hover {
+    color: rgb(201, 30, 0);
+}
+
+.modalContent h3 {
+    margin: 0px 0px 10px 0px;
+}
+
+.Logout {
+    padding: 5px 10px;
+    border: none;
+    background-color: rgb(181, 21, 0);
+    font-family: 'Poppins';
+    color: white;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+.Logout:hover {
+    background-color: rgb(239, 28, 0);
+    cursor: pointer;
+}
+
+.addressesContainer h4 {
+    color: rgb(202, 0, 0);
+    font-family: 'Poppins';
+    font-weight: 400;
+}
+
+.addressesContainer h4 button {
+    border: none;
+    background-color: #282828;
+    color: aliceblue;
+    font-family: 'Poppins';
+    border-radius: 5px;
+    padding: 2px 15px;
+    transition: 0.2s background ease-in;
+}
+
+.addressesContainer h4 button:hover {
+    background-color: rgb(161, 0, 0);
+    cursor: pointer;
+}

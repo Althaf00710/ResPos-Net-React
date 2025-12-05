@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerAddressController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CustomerAddressController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\DeliveryAddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\DeliveryAddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\DailyBalanceUpdateService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\DailyBalanceUpdateService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\InitialCashBalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\InitialCashBalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\CustomerController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\InitialCashBalanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\InitialCashBalanceController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\PackageController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\PackageController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\EmailService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Migrations\\20240906180328_latest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20240906180328_latest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\OrderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\Dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\Dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\BusinessSettingsService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Services\\BusinessSettingsService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\BusinessSettingsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Controllers\\BusinessSettingsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\BusinessSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\BusinessSettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\BusinessSettings\\ChargeViewDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTO\\BusinessSettings\\ChargeViewDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\Order\\OrderCreateDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DTO\\Order\\OrderCreateDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\CustomerAddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\CustomerAddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PackageController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\PackageController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PackageController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\PackageController.cs",
+              "RelativeToolTip": "Controllers\\PackageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T16:51:08.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InitialCashBalanceController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\InitialCashBalanceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InitialCashBalanceController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\InitialCashBalanceController.cs",
+              "RelativeToolTip": "Controllers\\InitialCashBalanceController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T16:51:02.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InitialCashBalance.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\InitialCashBalance.cs",
+              "RelativeDocumentMoniker": "Models\\InitialCashBalance.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\InitialCashBalance.cs",
+              "RelativeToolTip": "Models\\InitialCashBalance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T16:50:58.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAD4vwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:33:26.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAlwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:42:21.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T21:12:56.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerAddressController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerAddressController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerAddressController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\CustomerAddressController.cs",
+              "RelativeToolTip": "Controllers\\CustomerAddressController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-18T16:51:05.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-10T06:35:50.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:32:26.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DailyBalanceUpdateService.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\DailyBalanceUpdateService.cs",
+              "RelativeDocumentMoniker": "Services\\DailyBalanceUpdateService.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\DailyBalanceUpdateService.cs",
+              "RelativeToolTip": "Services\\DailyBalanceUpdateService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwB8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:05:25.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-10T06:05:09.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:04:49.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20240906180328_latest.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Migrations\\20240906180328_latest.cs",
+              "RelativeDocumentMoniker": "Migrations\\20240906180328_latest.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Migrations\\20240906180328_latest.cs",
+              "RelativeToolTip": "Migrations\\20240906180328_latest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T07:22:47.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAYwLQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:27:10.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dbconfig.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\Dbconfig.cs",
+              "RelativeDocumentMoniker": "Services\\Dbconfig.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\Dbconfig.cs",
+              "RelativeToolTip": "Services\\Dbconfig.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:32:53.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BusinessSettingsService.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\BusinessSettingsService.cs",
+              "RelativeDocumentMoniker": "Services\\BusinessSettingsService.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Services\\BusinessSettingsService.cs",
+              "RelativeToolTip": "Services\\BusinessSettingsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T06:35:31.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BusinessSettingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\BusinessSettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BusinessSettingsController.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Controllers\\BusinessSettingsController.cs",
+              "RelativeToolTip": "Controllers\\BusinessSettingsController.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAQwF8BAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:42:22.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BusinessSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\BusinessSettings.cs",
+              "RelativeDocumentMoniker": "Models\\BusinessSettings.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\BusinessSettings.cs",
+              "RelativeToolTip": "Models\\BusinessSettings.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswB4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:34:50.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChargeViewDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\BusinessSettings\\ChargeViewDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\BusinessSettings\\ChargeViewDTO.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\BusinessSettings\\ChargeViewDTO.cs",
+              "RelativeToolTip": "DTO\\BusinessSettings\\ChargeViewDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:44:44.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\Order\\OrderCreateDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\Order\\OrderCreateDTO.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\DTO\\Order\\OrderCreateDTO.cs",
+              "RelativeToolTip": "DTO\\Order\\OrderCreateDTO.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:30:57.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CustomerAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\CustomerAddress.cs",
+              "RelativeDocumentMoniker": "Models\\CustomerAddress.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\CustomerAddress.cs",
+              "RelativeToolTip": "Models\\CustomerAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T21:24:01.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA6wDUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:30:00.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "Models\\DeliveryAddress.cs",
+              "ToolTip": "C:\\Users\\Altha\\OneDrive\\Desktop\\ResPosWeb\\DevHeads\\ResServer\\Models\\DeliveryAddress.cs",
+              "RelativeToolTip": "Models\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T19:29:44.048Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

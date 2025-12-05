@@ -1,0 +1,110 @@
+.salesContainer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 0 20px 20px;
+  background-color: #f7f7f7;
+  min-height: 100vh;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.leftContainer {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.foodListContainer {
+  flex-grow: 1;
+  width: 100%;
+  max-height: calc(100vh - 10px);
+  overflow-y: auto;
+  padding-right: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.1);
+}
+
+.categorySection {
+  margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    background-color: #f7f7f7;
+    border-radius: 24px;
+}
+
+.categoryTitle {
+  font-size: 1.3em;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: 'Poppins';
+  color: #0e0e0e;
+}
+
+.subcategoryFilter {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.subcategoryButton {
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #cc0000;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: background-color 0.3s;
+}
+
+.subcategoryButton:hover {
+  background-color: #ff2424;
+}
+
+.subcategorySection {
+  margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.subcategoryTitle {
+  font-size: 1em;
+    font-weight: 400;
+    margin: 10px;
+    font-family: 'Poppins';
+    color: #2b2b2b;
+}
+
+.foodList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 5px;
+  width: 100%;
+}
+
+.cartContainer {
+  flex: 1;
+  position: sticky;
+  top: 20px;
+  width: 100%;
+  max-width: 300px;
+  background-color: rgb(235, 232, 232);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) rgba(0, 0, 0, 0.1);
+}

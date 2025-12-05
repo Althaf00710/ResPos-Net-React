@@ -1,0 +1,116 @@
+.orderCard {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-top 0.3s ease;
+  width: 280px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.orderCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(59, 59, 59, 0.453);
+}
+
+.orderCardHeader {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 5px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.status {
+  display: inline-block;
+  font-size: 16px;
+  padding: 10px 10px;
+  color: #ffffff;
+  border-radius: 5px;
+  font-family: 'Poppins';
+  font-weight: 400;
+}
+
+.statusImage {
+  width: 70px;
+  height: auto;
+  float: left;
+  margin-right: 10px;
+}
+
+.orderCardBody {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+  text-align: left;
+  padding: 10px;
+}
+
+.orderCardBody p {
+  margin: 3px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.orderCardBody .pricecard {
+  color: #bb1000;
+  font-weight: 700;
+  font-size: 18px;
+} 
+
+.orderCardFooter {
+  text-align: right;
+  margin-top: 10px;
+}
+
+.callButton {
+  background-color: #28a745;
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.callButton:hover {
+  background-color: #218838;
+}
+
+/* Border top styles for different statuses */
+.borderDelivered {
+  background-color: 6px solid #28a745; /* Green for Delivered */
+}
+
+.borderOnYourWay {
+  background-color: #007bff; /* Blue for On your way */
+}
+
+.borderPickedUp {
+  background-color: #ff8800; /* Orange for Picked Up */
+}
+
+.borderReadyToPickup {
+  background-color: #ffd21f; /* Yellow for Ready to Pickup */
+}
+
+.borderServed {
+  background-color: #6f42c1; /* Purple for Served */
+}
+
+.borderConfirmed {
+  background-color: #17a2b8; /* Cyan for Confirmed */
+}
+
+.borderPreparing {
+  background-color: #ff2407; /* Yellow for Preparing */
+}
+
+.borderServing {
+  background-color: #ff6f61; /* Red for Serving */
+}

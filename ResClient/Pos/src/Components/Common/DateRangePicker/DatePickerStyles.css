@@ -1,0 +1,39 @@
+/* DatePickerStyles.css */
+.react-datepicker {
+    background-color: white;
+    border: 1px solid #ccc;
+  }
+  
+  .react-datepicker__month-container {
+    width: auto;
+  }
+  
+  .react-datepicker__day--selected,
+  .react-datepicker__day--in-range {
+    background-color: #6a00ff;
+    color: white;
+  }
+  
+  .react-datepicker__day:hover {
+    background-color: #d4d4d4;
+  }
+  
+  .actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .actions button {
+    background-color: #6a00ff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .actions button:hover {
+    background-color: #8a33ff;
+  }
+  

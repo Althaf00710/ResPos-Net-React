@@ -1,0 +1,56 @@
+﻿@model ResServer.Models.Order
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Bill</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 8px 12px; border: 1px solid #ddd; text-align: left; }
+        th { background-color: #f4f4f4; }
+        h1 { text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Order Bill</h1>
+    <p><strong>Order ID:</strong> @Model.Id</p>
+    <p><strong>Date:</strong> @Model.OrderDate</p>
+    <p><strong>Customer ID:</strong> @Model.CustomerId</p>
+    <hr>
+    <h2>Order Items</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Quantity</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.OrderItems)
+            {
+                <tr>
+                    <td>@item.FoodItem.Name</td>
+                    <td>@item.Quantity</td>
+                    <td>@item.Price:C</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <hr>
+    <p><strong>SubTotal:</strong> @Model.SubTotal:C</p>
+    <p><strong>Service Charge:</strong> @(Model.ServiceCharge * 100)%</p>
+    <p><strong>Delivery Fee:</strong> @Model.DeliveryFee:C</p>
+    <p><strong>Total:</strong> @(Model.SubTotal + Model.SubTotal * Model.ServiceCharge + Model.DeliveryFee):C</p>
+    <hr>
+    <p style="text-align: center;">Thank you for your order!</p>
+    <script>
+        window.onload = function() {
+            window.print();
+        };
+    </script>
+</body>
+</html>

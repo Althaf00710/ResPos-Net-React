@@ -1,0 +1,69 @@
+.foodList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center aligns the food items */
+    width: 100%;
+    flex-direction: row;
+}
+
+.categorySection {
+    width: 100%; /* Ensures category sections take the full width */
+    backdrop-filter: blur(4px);
+    margin: 15px;
+    border-radius: 15px;
+    text-align: center; /* Center align category titles and subcategories */
+}
+
+.categoryTitle {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #C59D5F;
+    text-align: center; 
+    font-family: 'Tangerine', cursive;
+}
+
+.subcategoryFilter {
+    display: flex;
+    justify-content: center; /* Center align subcategory buttons */
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.subcategoryButton {
+    background-color: #c41000;
+    color: #fff;
+    border: none;
+    padding: 3px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: 'Poppins';
+    font-weight: 400;
+    transition: 0.5s background ease;
+}
+
+.subcategoryButton:hover {
+    background-color: #f51800;
+}
+
+.subcategorySection {
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.subcategoryTitle {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #bf0000;
+    text-align: center;
+    font-family: fantasy;
+    font-weight: 400;
+}
+
+.foodItemsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center align the food cards */
+    gap: 20px; /* Adjusts the spacing between food cards */
+}

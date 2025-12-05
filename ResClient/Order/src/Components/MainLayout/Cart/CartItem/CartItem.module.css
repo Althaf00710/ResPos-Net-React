@@ -1,0 +1,103 @@
+.cartItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Space out the elements */
+  padding: 10px;
+  background-color: rgb(240, 240, 240);
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 5px;
+}
+
+.cartItemDetails {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between; /* Space out name and controls */
+}
+
+.cartItemName {
+  font-size: 1em;
+  font-weight: 300;
+  margin-right: 15px; /* Add some space between name and controls */
+}
+
+.cartItemControls {
+  display: flex;
+  align-items: center;
+}
+
+.cartItemPrice {
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 15px; /* Space between price and quantity controls */
+}
+
+.cartItemQuantity {
+  display: flex;
+  align-items: center;
+}
+
+.cartItemButton {
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px;
+  border-radius: 5px;
+}
+
+.cartItemButtonImage {
+  height: 20px;
+  width: 20px;
+}
+
+.minus {
+  background-color: #ff4d4d; /* Red background for minus button */
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.plus {
+  background-color: #28a74e; /* Green background for plus button */
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.minus:hover {
+  background-color: #e03d2b;
+}
+
+.plus:hover {
+  background-color: #218838;
+}
+
+.cartItemQuantityInput {
+  width: 30px; /* Make the input field wider */
+  text-align: center;
+  -moz-appearance: textfield;
+  height: 24px;
+  border: 0;
+}
+
+.cartItemQuantityInput::-webkit-outer-spin-button,
+.cartItemQuantityInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.cartItemRemove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 15px; /* Space between controls and remove button */
+}
+
+.cartItemRemoveImage {
+  height: 27px;
+  width: auto;
+}

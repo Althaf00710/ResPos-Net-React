@@ -1,0 +1,172 @@
+.card {
+    position: relative;
+    min-width: 120px;
+    width: 225px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f3f3f3;
+    text-align: center;
+    transition: transform 0.3s ease;
+    margin: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 170px; 
+    height: 350px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.imageContainer {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-top: 70%;
+    overflow: visible;
+    display: flex;
+    justify-content: center;
+}
+
+.foodImage {
+    position: absolute;
+    top: -40%;
+    width: 90%;
+    height: auto;
+}
+
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.foodName {
+    font-size: 1.2rem;
+    margin: 10px 0;
+    color: #cf0000;
+}
+
+.foodDescription {
+    font-size: 1rem;
+    color: #000000;
+    flex: 1;
+    margin: 5px 0; /* Add margin-bottom to create space between description and price */
+    overflow: hidden; /* Hide overflow text */
+    text-overflow: ellipsis; /* Show ellipsis for overflow text */
+    display: -webkit-box; /* Fallback for older browsers */
+    -webkit-line-clamp: 3; /* Number of lines to show */
+    -webkit-box-orient: vertical; /* Vertical orientation for the box */
+}
+
+.price {
+    font-size: 1.2rem;
+    color: #000000;
+    font-weight: bold;
+}
+
+.quantityCart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.quantityCart .price {
+    width: 100%;
+    text-align: center;
+    margin: 5px;
+}
+
+.quantityCart button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    background-color: #151515;
+}
+
+.quantityCart .minus {
+    background-color: #e55d4f;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.quantityCart .minus:hover {
+    background-color: #ff5555;
+}
+
+.quantityCart .plus {
+    background-color: #00b953;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    margin-right: 2px;
+}
+
+.quantityCart .plus:hover {
+    background-color: #00da62;    
+}
+
+.plus , .minus {
+    height: 36px;
+    width: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.quantityCart button img {
+    height: 32px;
+    width: auto;
+}
+
+.quantity {
+    width: 15%;
+    height: 36px;
+    text-align: center;
+    -moz-appearance: textfield;
+    border-radius: 0;
+    border: 0px;
+    background-color: #ffffff;
+}
+
+.quantity::-webkit-outer-spin-button,
+.quantity::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.addToCart {
+    background-color: #ff6f61;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-left: 2px;
+}   
+
+.addToCart:hover {
+    background-color: #ce2e20;
+}
+
+.addToCart:active {
+    background-color: #fb5745;
+}
+
+@media (max-width: 768px) {
+    .card {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+}

@@ -1,0 +1,104 @@
+.container {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    min-height: 91vh;
+}
+
+.container header h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #333;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 15px;
+    flex-direction: row-reverse;
+}
+
+.control-item {
+    flex: 1 1 200px; /* Allow items to grow but maintain a minimum width */
+    max-width: 300px; /* Limit the maximum width for each control */
+}
+
+/* .control-item.search {
+    flex: 2 1 400px; Make the search bar wider
+} */
+
+.control-item.add-button {
+    flex: 0 0 auto; /* Fix the Add Button width */
+    min-width: 150px;
+}
+
+.control-item select,
+.control-item input {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.add-button button {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #00008b; /* Dark blue background */
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-button button:hover {
+    background-color: #0000b3; /* Lighter blue on hover */
+}
+
+@media (max-width: 768px) {
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .control-item {
+        max-width: 100%;
+        flex: 1 1 100%; /* Full width on mobile */
+    }
+
+    .add-button {
+        align-self: stretch;
+    }
+}
+
+.tableDesign {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tableDesign th,
+.tableDesign td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tableDesign th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.tableDesign tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.tableDesign tbody tr:last-child td {
+    border-bottom: none;
+}
