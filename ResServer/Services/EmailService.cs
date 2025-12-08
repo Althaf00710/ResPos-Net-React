@@ -20,8 +20,8 @@ namespace ResServer.Services
 		{
 			_smtpHost = configuration["Smtp:Host"];
 			_smtpPort = int.Parse(configuration["Smtp:Port"]);
-			_smtpUsername = configuration["Smtp:Username"]; //kbcfoods@outlook.com
-			_smtpPassword = configuration["Smtp:Password"]; //kbckbc123
+			_smtpUsername = configuration["Smtp:Username"]; 
+			_smtpPassword = configuration["Smtp:Password"]; 
 			_fromEmail = configuration["Smtp:FromEmail"];
 			_logger = logger;
 		}
